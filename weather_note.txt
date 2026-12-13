@@ -1,0 +1,1 @@
+Current Weather: Current: 77.5°F, High: 89.0°F, Low: 66.2°F
